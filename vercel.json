@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://novamind-ai-7lqo.onrender.com/api/:path*"
+    }
+  ]
+}
